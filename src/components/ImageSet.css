@@ -1,0 +1,116 @@
+.image-card {
+  position: relative;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 260px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.image-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tooltip {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  background: black;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  white-space: nowrap;
+  z-index: 5;
+}
+
+.image-wrapper:hover .tooltip {
+  display: block;
+}
+
+.placeholder {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #e5e5e5;
+}
+
+.circle-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.loading-box {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #cfcfcf;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error-box {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #ffdada;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #d00;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.big-error-icon {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 34px;
+  height: 34px;
+  background: #d60000;
+  color: white;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
